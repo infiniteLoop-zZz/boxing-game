@@ -30,10 +30,10 @@ b1 = mk_fighter("B85", 85); b1.F_raw = 50; apply_between_round_recovery(b1); pri
 b2 = mk_fighter("B35", 35); b2.F_raw = 50; apply_between_round_recovery(b2); print("STA35 ->", b2.F_raw)  # 36
 
 print("\n=== Clinch and passive ===")
-print("ClinchReduce(90) =", ClinchReduce(90))      # expect 13
-print("ClinchReduce(10) =", ClinchReduce(10))      # expect 11
-print("PassiveBeatRecover(80) =", PassiveBeatRecover(80))  # expect 2
-print("PassiveBeatRecover(20) =", PassiveBeatRecover(20))  # expect 2
+print("clinch_reduce(90) =", clinch_reduce(90))      # expect 13
+print("clinch_reduce(10) =", clinch_reduce(10))      # expect 11
+print("passive_beat_recover(80) =", passive_beat_recover(80))  # expect 2
+print("passive_beat_recover(20) =", passive_beat_recover(20))  # expect 2
 
 print("\n=== Same F_raw, different STA ===")
 x1 = mk_fighter("X85", 85); x1.F_raw = 40
