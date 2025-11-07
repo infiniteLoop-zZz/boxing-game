@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from core.models import FighterRT
+from bgcore.models import FighterRT
 
 def clamp(x: float | int, lo: float | int, hi: float | int) -> float | int:
     """

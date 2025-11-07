@@ -1,8 +1,8 @@
 # sanity_fatigue_check.py
-from core.models import Stats, FighterRT
-from core.fatigue import (
+from bgcore.models import Stats, FighterRT
+from bgcore.fatigue import (
     k, F_eff, P_FAT,
-    BR, ClinchReduce, PassiveBeatRecover,
+    BR, clinch_reduce, passive_beat_recover,
     apply_between_round_recovery, apply_clinch_recovery, apply_passive_recovery,
 )
 
